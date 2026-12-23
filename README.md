@@ -20,14 +20,14 @@ Explore top-rated movie data from The Movie Database (TMDB), from collecting API
 
 ## Run the notebooks
 
-1. Clone this repository and install the dependencies:
+1. Clone this repository, change into its root directory, and run:
 
    ```bash
    pip install jupyter pandas numpy matplotlib seaborn scikit-learn requests
    jupyter notebook
    ```
 
-2. Open **best movie analysis.ipynb**. Change the CSV path to `Movie_Top.csv` and skip or adapt the Google Colab Drive mount when running locally.
+2. Open **best movie analysis.ipynb** in Jupyter, restart the kernel, and run all cells. The notebook reads the bundled `Movie_Top.csv` from the repository root.
 3. To collect fresh data, obtain a TMDB API key from the [TMDB developer documentation](https://developer.themoviedb.org/docs/getting-started), open **Api_to_csv.ipynb**, and replace the API key placeholders locally. Keep your key out of committed files.
 
 ## Notes and limitations
